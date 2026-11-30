@@ -1,0 +1,36 @@
+{
+    "version": "1.0.1",
+    "description": "Press Win+Tab and get a dark window switcher instead of Task View. Search windows, pin apps, move windows between virtual desktops.",
+    "homepage": "https://github.com/GavinZhang2012/WinTabWidget",
+    "license": "MIT",
+    "notes": [
+        "Run 'wintab' (or WinTab Widget in the Start menu) to start it. It lives in the system tray.",
+        "To start it with Windows, turn on 'Start with Windows' in its Settings."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/GavinZhang2012/WinTabWidget/releases/download/v1.0.1/WinTabWidget.exe",
+            "hash": "aa9041c709ab1ff542d52aea6689260b82638539da5cd7a066880315a46f8792"
+        }
+    },
+    "bin": [
+        [
+            "WinTabWidget.exe",
+            "wintab"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "WinTabWidget.exe",
+            "WinTab Widget"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/GavinZhang2012/WinTabWidget/releases/download/v$version/WinTabWidget.exe"
+            }
+        }
+    }
+}
